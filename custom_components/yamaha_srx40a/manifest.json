@@ -1,6 +1,9 @@
 {
   "domain": "yamaha_srx40a",
   "name": "Yamaha TRUE X-BAR 40A (SR-X40A)",
+  "categories": [
+    "media_entertainment.speakers_audio"
+  ],
   "codeowners": [
     "@SpaceRichard"
   ],
@@ -10,5 +13,5 @@
   "iot_class": "local_polling",
   "issue_tracker": "https://github.com/SpaceRichard/ha-yamaha-srx40a/issues",
   "requirements": [],
-  "version": "0.5.1"
+  "version": "0.5.0"
 }
