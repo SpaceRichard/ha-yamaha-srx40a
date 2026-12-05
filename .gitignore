@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+# Das Client-Zertifikat gehört nicht ins Repository
+*.pem

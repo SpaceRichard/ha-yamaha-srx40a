@@ -1,0 +1,107 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Yamaha SR-X40A",
+        "description": "IP address of your Yamaha TRUE X-BAR 40A (SR-X40A). Ideally reserved in your DHCP server.",
+        "data": {
+          "host": "IP address"
+        }
+      },
+      "certificate": {
+        "title": "Client certificate",
+        "description": "The soundbar requires the same client certificate as the Yamaha app. It is not bundled.\n\nYou can download it now from the public repository {repo}. It will be saved as {filename} in your Home Assistant configuration folder. The certificate is not ours; only download it if you are fine with that.\n\nAlternatively, place the file yourself as {filename} in the configuration folder and restart the setup. See the README for instructions.",
+        "submit": "Download certificate"
+      },
+      "reconfigure": {
+        "title": "Change IP address",
+        "description": "New IP address of the same soundbar.",
+        "data": {
+          "host": "IP address"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot connect to the soundbar. Check the IP address and your network.",
+      "no_certificate": "Client certificate not found.",
+      "invalid_certificate": "The client certificate could not be read.",
+      "download_failed": "The certificate could not be downloaded. Check your internet access or place the file yourself."
+    },
+    "abort": {
+      "already_configured": "This soundbar is already set up.",
+      "reconfigure_successful": "The IP address was changed.",
+      "wrong_device": "A different soundbar answers at this address."
+    }
+  },
+  "entity": {
+    "select": {
+      "source": {
+        "name": "Source",
+        "state": {
+          "tv": "TV",
+          "hdmi": "HDMI",
+          "bluetooth": "Bluetooth"
+        }
+      },
+      "sound_program": {
+        "name": "Sound program",
+        "state": {
+          "standard": "Standard",
+          "stereo": "Stereo",
+          "movie": "Movie",
+          "game": "Game",
+          "all_mode": "All Mode"
+        }
+      }
+    },
+    "number": {
+      "volume": {
+        "name": "Volume"
+      },
+      "subwoofer_volume": {
+        "name": "Subwoofer"
+      },
+      "surround_left_volume": {
+        "name": "Surround left"
+      },
+      "surround_right_volume": {
+        "name": "Surround right"
+      }
+    },
+    "switch": {
+      "power": {
+        "name": "Power"
+      },
+      "clear_voice": {
+        "name": "Clear Voice"
+      },
+      "bass_extension": {
+        "name": "Bass Extension"
+      }
+    },
+    "binary_sensor": {
+      "subwoofer_connection": {
+        "name": "Subwoofer connected"
+      },
+      "surround_left_connection": {
+        "name": "Surround left connected"
+      },
+      "surround_right_connection": {
+        "name": "Surround right connected"
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Yamaha SR-X40A",
+        "data": {
+          "extra_entities": "Simple extra entities (power, volume, source)"
+        },
+        "data_description": {
+          "extra_entities": "The media player already does all of this. The extra entities are meant for dashboard lists and automations and share their state with the media player."
+        }
+      }
+    }
+  }
+}

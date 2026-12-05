@@ -1,0 +1,107 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Yamaha SR-X40A",
+        "description": "IP-Adresse deiner Yamaha TRUE X-BAR 40A (SR-X40A). Am besten per DHCP-Reservierung fest vergeben.",
+        "data": {
+          "host": "IP-Adresse"
+        }
+      },
+      "certificate": {
+        "title": "Client-Zertifikat",
+        "description": "Die Soundbar verlangt dasselbe Client-Zertifikat wie die Yamaha-App. Es wird nicht mitgeliefert.\n\nDu kannst es jetzt aus dem öffentlichen Repository {repo} laden. Es wird als {filename} im Home-Assistant-Konfigurationsordner gespeichert. Das Zertifikat gehört nicht uns; lade es nur, wenn du damit einverstanden bist.\n\nAlternativ legst du die Datei selbst als {filename} in den Konfigurationsordner und startest die Einrichtung neu. Eine Anleitung steht in der README.",
+        "submit": "Zertifikat laden"
+      },
+      "reconfigure": {
+        "title": "IP-Adresse ändern",
+        "description": "Neue IP-Adresse derselben Soundbar.",
+        "data": {
+          "host": "IP-Adresse"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Keine Verbindung zur Soundbar. IP-Adresse und Netzwerk prüfen.",
+      "no_certificate": "Client-Zertifikat nicht gefunden.",
+      "invalid_certificate": "Client-Zertifikat konnte nicht gelesen werden.",
+      "download_failed": "Das Zertifikat konnte nicht geladen werden. Internetzugang prüfen oder die Datei selbst ablegen."
+    },
+    "abort": {
+      "already_configured": "Diese Soundbar ist bereits eingerichtet.",
+      "reconfigure_successful": "Die IP-Adresse wurde geändert.",
+      "wrong_device": "Unter dieser Adresse meldet sich eine andere Soundbar."
+    }
+  },
+  "entity": {
+    "select": {
+      "source": {
+        "name": "Quelle",
+        "state": {
+          "tv": "TV",
+          "hdmi": "HDMI",
+          "bluetooth": "Bluetooth"
+        }
+      },
+      "sound_program": {
+        "name": "Klangprogramm",
+        "state": {
+          "standard": "Standard",
+          "stereo": "Stereo",
+          "movie": "Film",
+          "game": "Spiel",
+          "all_mode": "All Mode"
+        }
+      }
+    },
+    "number": {
+      "volume": {
+        "name": "Lautstärke"
+      },
+      "subwoofer_volume": {
+        "name": "Subwoofer"
+      },
+      "surround_left_volume": {
+        "name": "Surround links"
+      },
+      "surround_right_volume": {
+        "name": "Surround rechts"
+      }
+    },
+    "switch": {
+      "power": {
+        "name": "An/Aus"
+      },
+      "clear_voice": {
+        "name": "Clear Voice"
+      },
+      "bass_extension": {
+        "name": "Bass Extension"
+      }
+    },
+    "binary_sensor": {
+      "subwoofer_connection": {
+        "name": "Subwoofer verbunden"
+      },
+      "surround_left_connection": {
+        "name": "Surround links verbunden"
+      },
+      "surround_right_connection": {
+        "name": "Surround rechts verbunden"
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Yamaha SR-X40A",
+        "data": {
+          "extra_entities": "Einfache Zusatz-Entities (An/Aus, Lautstärke, Quelle)"
+        },
+        "data_description": {
+          "extra_entities": "Der Media Player kann das alles schon. Die Zusatz-Entities sind nur für Dashboard-Listen und Automationen gedacht und teilen sich den Zustand mit dem Media Player."
+        }
+      }
+    }
+  }
+}
