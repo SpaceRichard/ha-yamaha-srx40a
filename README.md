@@ -6,7 +6,7 @@
 
 **Deutsch** · [English](#english)
 
-[![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://hacs.xyz)
+[![HACS Default](https://img.shields.io/badge/HACS-Default-41BDF5.svg)](https://hacs.xyz)
 [![Validate](https://github.com/SpaceRichard/ha-yamaha-srx40a/actions/workflows/validate.yaml/badge.svg)](https://github.com/SpaceRichard/ha-yamaha-srx40a/actions/workflows/validate.yaml)
 
 Schlanke, lokale Home-Assistant-Integration **nur für die Yamaha TRUE X-BAR 40A (Modell SR-X40A)**, inklusive der
@@ -40,17 +40,34 @@ Getestet mit einer SR-X40A, Firmware `1.8.010000`. Andere Modelle und Firmware-S
 
 ## Installation
 
-**Über HACS (benutzerdefiniertes Repository):**
+### Über den Marketplace / HACS (empfohlen)
 
-1. **HACS** öffnen, oben rechts Menü (drei Punkte), **Benutzerdefinierte Repositories**.
-2. Die Adresse dieses GitHub-Repositories eintragen, Kategorie **Integration**, **Hinzufügen**.
-3. **Yamaha TRUE X-BAR 40A (SR-X40A)** in HACS suchen und **Herunterladen**.
-4. Home Assistant **neu starten**.
+[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=SpaceRichard&repository=ha-yamaha-srx40a&category=integration)
 
-[![Repository in HACS öffnen](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=SpaceRichard&repository=ha-yamaha-srx40a&category=integration)
+Oder manuell:
 
-**Manuell:** Den Ordner `custom_components/yamaha_srx40a` nach `<Konfigurationsordner>/custom_components/`
-kopieren (der Ordner mit der `configuration.yaml`) und Home Assistant neu starten.
+1. In Home Assistant den **Marketplace** öffnen (je nach Version heißt der Eintrag **HACS**).
+2. Nach **Yamaha TRUE X-BAR 40A** suchen und öffnen.
+3. **Herunterladen** wählen.
+4. **Home Assistant neu starten** (Einstellungen → System → Neustart).
+
+Die Integration ist in der Standardliste von HACS enthalten, ein eigenes Repository muss dafür nicht hinzugefügt werden.
+Danach die Integration einrichten, das Client-Zertifikat steht im nächsten Abschnitt.
+
+### Optional: als benutzerdefiniertes Repository
+
+Nur nötig, wenn die Integration in der Suche noch nicht auftaucht oder du eine neuere Version direkt aus GitHub testen
+möchtest:
+
+1. **Marketplace / HACS** öffnen → oben rechts **⋮** → **Benutzerdefinierte Repositories**.
+2. `https://github.com/SpaceRichard/ha-yamaha-srx40a` eintragen, Kategorie **Integration**, auf *Hinzufügen* klicken.
+3. Die Integration wie oben herunterladen und Home Assistant neu starten.
+
+### Manuell
+
+1. Den Ordner `custom_components/yamaha_srx40a` aus diesem Repository in das Verzeichnis `config/custom_components/`
+   deiner Home-Assistant-Installation kopieren (inklusive der Unterordner `brand` und `translations`).
+2. Home Assistant neu starten.
 
 ## Das Client-Zertifikat
 
@@ -214,17 +231,36 @@ Everything runs locally. The state is polled every 15 seconds and once more shor
 
 Tested with an SR-X40A, firmware `1.8.010000`. Other models and firmware versions have not been checked.
 
-## Installing
+## Installation
 
-**Via HACS (custom repository):**
+### Via the Marketplace / HACS (recommended)
 
-1. Open **HACS**, menu (three dots) at the top right, **Custom repositories**.
-2. Enter the address of this GitHub repository, category **Integration**, **Add**.
-3. Find **Yamaha TRUE X-BAR 40A (SR-X40A)** in HACS and **Download** it.
-4. **Restart** Home Assistant.
+[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=SpaceRichard&repository=ha-yamaha-srx40a&category=integration)
 
-**Manual:** Copy the folder `custom_components/yamaha_srx40a` to `<configuration folder>/custom_components/` (the
-folder containing `configuration.yaml`) and restart Home Assistant.
+Or manually:
+
+1. In Home Assistant, open the **Marketplace** (depending on your version the entry is called **HACS**).
+2. Search for **Yamaha TRUE X-BAR 40A** and open it.
+3. Choose **Download**.
+4. **Restart Home Assistant** (Settings → System → Restart).
+
+The integration is part of the HACS default list, so you do not need to add a repository of your own.
+Then set up the integration; the client certificate is described in the next section.
+
+### Optional: as a custom repository
+
+Only needed if the integration does not show up in the search yet, or if you want to test a newer version straight from
+GitHub:
+
+1. Open **Marketplace / HACS** → **⋮** at the top right → **Custom repositories**.
+2. Enter `https://github.com/SpaceRichard/ha-yamaha-srx40a`, category **Integration**, click *Add*.
+3. Download the integration as above and restart Home Assistant.
+
+### Manual
+
+1. Copy the folder `custom_components/yamaha_srx40a` from this repository into the `config/custom_components/`
+   directory of your Home Assistant installation (including the subfolders `brand` and `translations`).
+2. Restart Home Assistant.
 
 ## The client certificate
 
